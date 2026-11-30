@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it using the metadata from this file."
+type: software
+title: "honest-agent-hooks: Claude Code PreToolUse hooks that deny instead of warning"
+abstract: "Two Claude Code PreToolUse hooks that deny instead of warning: no hand-editing tracked files in a shared git clone, no unconditional success echo. Witness suite included."
+authors:
+  - name: "AAAA Coalition"
+repository-code: "https://github.com/AAAA-Coalition/honest-agent-hooks"
+url: "https://github.com/AAAA-Coalition/honest-agent-hooks"
+license: MIT
+keywords:
+  - "agent-safety"
+  - "ai-agents"
+  - "claude-code"
+  - "developer-tools"
+  - "git"
+  - "hooks"
+  - "python"

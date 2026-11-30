@@ -1,0 +1,30 @@
+{
+  "title": "honest-agent-hooks: Claude Code PreToolUse hooks that deny instead of warning",
+  "upload_type": "software",
+  "description": "<p>Two Claude Code PreToolUse hooks that deny instead of warning: no hand-editing tracked files in a shared git clone, no unconditional success echo. Witness suite included.</p><p>Source: <a href=\"https://github.com/AAAA-Coalition/honest-agent-hooks\">https://github.com/AAAA-Coalition/honest-agent-hooks</a></p>",
+  "creators": [
+    {
+      "name": "AAAA Coalition"
+    }
+  ],
+  "access_right": "open",
+  "license": "mit",
+  "keywords": [
+    "agent-safety",
+    "ai-agents",
+    "claude-code",
+    "developer-tools",
+    "git",
+    "hooks",
+    "python"
+  ],
+  "language": "eng",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/AAAA-Coalition/honest-agent-hooks",
+      "relation": "isSupplementTo",
+      "resource_type": "software",
+      "scheme": "url"
+    }
+  ]
+}
