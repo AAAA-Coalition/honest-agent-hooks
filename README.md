@@ -105,6 +105,16 @@ fire will tell you.
 
 ## Install
 
+As a Claude Code plugin (both hooks, wired on `Bash`):
+
+```
+/plugin marketplace add AAAA-Coalition/honest-agent-hooks
+/plugin install honest-agent-hooks@honest-agent-hooks
+```
+
+The plugin calls `python`; the clone hook still needs the two environment
+variables below. Or install by hand:
+
 ```bash
 curl -O https://raw.githubusercontent.com/AAAA-Coalition/honest-agent-hooks/main/hooks/no_hand_edit_in_clone.py
 curl -O https://raw.githubusercontent.com/AAAA-Coalition/honest-agent-hooks/main/hooks/no_unconditional_success.py

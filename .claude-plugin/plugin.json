@@ -1,0 +1,13 @@
+{
+  "name": "honest-agent-hooks",
+  "version": "1.1.0",
+  "description": "Two PreToolUse hooks that deny instead of warning: no hand-edit of a git-tracked file inside a shared clone, and no success echo that runs whether or not the command succeeded.",
+  "author": {
+    "name": "AAAA Coalition",
+    "url": "https://github.com/AAAA-Coalition"
+  },
+  "homepage": "https://github.com/AAAA-Coalition/honest-agent-hooks",
+  "repository": "https://github.com/AAAA-Coalition/honest-agent-hooks",
+  "license": "MIT",
+  "keywords": ["hooks", "pretooluse", "agent-safety", "git", "honesty"]
+}

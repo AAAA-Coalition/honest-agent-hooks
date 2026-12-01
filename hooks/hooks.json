@@ -1,0 +1,20 @@
+{
+  "description": "honest-agent-hooks: deny instead of warning",
+  "hooks": {
+    "PreToolUse": [
+      {
+        "matcher": "Bash",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python -S \"${CLAUDE_PLUGIN_ROOT}/hooks/no_hand_edit_in_clone.py\""
+          },
+          {
+            "type": "command",
+            "command": "python -S \"${CLAUDE_PLUGIN_ROOT}/hooks/no_unconditional_success.py\""
+          }
+        ]
+      }
+    ]
+  }
+}
